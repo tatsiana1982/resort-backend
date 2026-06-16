@@ -1,0 +1,140 @@
+{
+  "spa": {
+    "id": "spa",
+    "name": "Azure Pearl Spa",
+    "description": "World-class wellness rituals and transformative treatments",
+    "emoji": "💆",
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=500&fit=crop&auto=format",
+    "items": [
+      {
+        "id": "balinese",
+        "name": "Royal Balinese Massage",
+        "duration": "90 min",
+        "price": 185,
+        "description": "Ancient Balinese techniques using warm coconut oil infused with ylang-ylang and frangipani.",
+        "emoji": "🌺",
+        "tag": "Best Seller"
+      },
+      {
+        "id": "crystal",
+        "name": "Crystal Healing Ritual",
+        "duration": "75 min",
+        "price": 220,
+        "description": "Rare crystals placed on chakra points with sound healing and guided breathwork.",
+        "emoji": "💎",
+        "tag": "Exclusive"
+      },
+      {
+        "id": "couples",
+        "name": "Couples Sanctuary",
+        "duration": "120 min",
+        "price": 450,
+        "description": "A shared journey for two with champagne foot bath and synchronised massage.",
+        "emoji": "💕",
+        "tag": "For Two"
+      },
+      {
+        "id": "hot-stone",
+        "name": "Volcanic Hot Stone Massage",
+        "duration": "80 min",
+        "price": 195,
+        "description": "Obsidian stones heated to perfection with deep tissue techniques.",
+        "emoji": "🪨"
+      },
+      {
+        "id": "beauty",
+        "name": "Azure Pearl Beauty Ritual",
+        "duration": "150 min",
+        "price": 380,
+        "description": "24k gold facial, scalp ritual, manicure, pedicure using La Mer and Sisley.",
+        "emoji": "✨",
+        "tag": "Premium"
+      },
+      {
+        "id": "hammam",
+        "name": "Ocean Hammam Experience",
+        "duration": "60 min",
+        "price": 160,
+        "description": "Traditional hammam steam ritual with sea salt scrub and rhassoul clay mask.",
+        "emoji": "🫧"
+      }
+    ],
+    "premiumPackage": {
+      "id": "spa-premium",
+      "name": "The Azure Pearl Signature Package",
+      "description": "Full-day spa journey: Balinese massage, Crystal healing, Beauty ritual, Private hammam, and lunch.",
+      "originalPrice": 940,
+      "price": 720,
+      "duration": "Full Day",
+      "emoji": "👑"
+    }
+  },
+  "restaurant": {
+    "id": "restaurant",
+    "name": "Azure Pearl Restaurant",
+    "description": "Fine dining with ocean views and world-class cuisine",
+    "emoji": "🍽️",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=500&fit=crop&auto=format",
+    "categories": ["Starters", "Mains", "Desserts", "Drinks"],
+    "menu": {
+      "Starters": [
+        { "name": "Tuna Tataki", "description": "Seared yellowfin, ponzu citrus, micro greens, tobiko pearls", "price": 38, "emoji": "🐟", "tag": "Chef's Signature" },
+        { "name": "Wagyu Carpaccio", "description": "A5 wagyu, truffle aioli, aged parmesan, capers, edible gold", "price": 52, "emoji": "🥩", "tag": "Premium" },
+        { "name": "Lobster Bisque", "description": "Blue lobster, cognac cream, saffron rouille, artisan sourdough", "price": 44, "emoji": "🦞" },
+        { "name": "Garden Tasting Plate", "description": "Heirloom vegetables, labneh, pomegranate, pistachio dukkah", "price": 28, "emoji": "🥗", "tag": "Vegan" }
+      ],
+      "Mains": [
+        { "name": "Whole Grilled Lobster", "description": "Maine lobster, herb butter, saffron risotto, microgreens", "price": 145, "emoji": "🦞", "tag": "Chef's Signature" },
+        { "name": "Wagyu Tenderloin", "description": "Australian A5, bone marrow butter, truffle pomme purée, jus", "price": 195, "emoji": "🥩", "tag": "Premium" },
+        { "name": "Sea Bass en Papillote", "description": "Wild sea bass, lemon confit, capers, fennel, tomato concassé", "price": 88, "emoji": "🐠" },
+        { "name": "Black Truffle Risotto", "description": "Arborio, fresh black truffle, parmigiano reggiano, aged balsamic", "price": 76, "emoji": "🍄", "tag": "Vegetarian" }
+      ],
+      "Desserts": [
+        { "name": "Chocolate Soufflé", "description": "Valrhona 72%, Tahitian vanilla, crème anglaise", "price": 38, "emoji": "🍫", "tag": "Must Try" },
+        { "name": "Tropical Vacherin", "description": "Mango sorbet, passion fruit curd, coconut meringue, gold leaf", "price": 32, "emoji": "🥭" },
+        { "name": "Cheese Trolley Selection", "description": "Artisan cheeses, seasonal compotes, honeycomb, crackers", "price": 55, "emoji": "🧀" },
+        { "name": "Azure Pearl Pavlova", "description": "Rose-scented meringue, lychee cream, exotic berry coulis", "price": 34, "emoji": "🍓", "tag": "Signature" }
+      ],
+      "Drinks": [
+        { "name": "Dom Pérignon 2015", "description": "Perfectly cellared champagne, chilled to perfection", "price": 320, "emoji": "🍾", "tag": "Collector" },
+        { "name": "Sunset Mocktail", "description": "Hibiscus, coconut water, lychee, sparkling yuzu, fresh herbs", "price": 22, "emoji": "🍹", "tag": "Non-Alcoholic" },
+        { "name": "Single Origin Coffee", "description": "Ethiopian Yirgacheffe, pour-over, with house chocolates", "price": 18, "emoji": "☕" },
+        { "name": "Tropical Detox Juice", "description": "Pineapple, turmeric, ginger, alkaline coconut water", "price": 24, "emoji": "🥤", "tag": "Healthy" }
+      ]
+    },
+    "vipDinner": {
+      "id": "restaurant-vip",
+      "name": "VIP Starlight Dinner for Two",
+      "description": "Private beach table, 7-course degustation, personal sommelier, and live acoustic guitarist",
+      "price": 480,
+      "emoji": "🌟"
+    }
+  },
+  "fitness": {
+    "id": "fitness",
+    "name": "Vitality Centre",
+    "description": "Fitness, yoga and wellness experiences",
+    "emoji": "💪",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=500&fit=crop&auto=format",
+    "activities": [
+      { "id": "yoga", "name": "Sunrise Yoga", "time": "06:00 AM", "duration": "60 min", "instructor": "Sita", "level": "All levels", "emoji": "🧘", "description": "Meditative flow on the sunrise deck overlooking the lagoon." },
+      { "id": "personal-training", "name": "Personal Training", "time": "Flexible", "duration": "45 min", "instructor": "Marcus", "level": "Tailored", "emoji": "💪", "description": "One-on-one session tailored to your goals.", "price": 120 },
+      { "id": "beach-run", "name": "Guided Beach Run", "time": "07:00 AM", "duration": "45 min", "instructor": "Priya", "level": "Moderate", "emoji": "🏃", "description": "Guided barefoot run along pristine white sand shoreline." },
+      { "id": "aqua", "name": "Aqua Aerobics", "time": "09:00 AM", "duration": "45 min", "instructor": "Leo", "level": "Easy", "emoji": "🏊", "description": "Low-impact water workout in the lagoon pool." },
+      { "id": "meditation", "name": "Forest Meditation", "time": "05:00 PM", "duration": "30 min", "instructor": "Ayu", "level": "Beginner", "emoji": "🌿", "description": "Guided mindfulness in the tropical garden sanctuary." },
+      { "id": "hiit", "name": "Sunset HIIT", "time": "05:30 PM", "duration": "40 min", "instructor": "Carlos", "level": "Intense", "emoji": "🔥", "description": "High-intensity interval training on the beach terrace." }
+    ]
+  },
+  "pool": {
+    "id": "pool",
+    "name": "Infinity Lagoon Pool",
+    "description": "Crystal waters, sunset views, and exclusive pool experiences",
+    "emoji": "🏊",
+    "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=500&fit=crop&auto=format",
+    "activities": [
+      { "id": "sunset-cocktail", "name": "Sunset Cocktail Tasting", "description": "5 signature cocktails curated for the golden hour", "price": 85, "emoji": "🍹" },
+      { "id": "float-session", "name": "Private Float Session", "description": "60-min private time in the heated crystal pool", "price": 120, "emoji": "🌊" },
+      { "id": "pool-cabana", "name": "Luxury Pool Cabana", "description": "Private daybed, butler service, and chilled towels", "price": 195, "emoji": "🏖️" }
+    ]
+  }
+}

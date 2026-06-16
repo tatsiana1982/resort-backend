@@ -1,0 +1,52 @@
+[
+  {
+    "id": "overwater-bungalow",
+    "name": "Overwater Bungalow Suite",
+    "tagline": "Sleep above the crystal lagoon",
+    "description": "A glass-floor bungalow perched over turquoise waters.",
+    "image": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&h=500&fit=crop&auto=format",
+    "features": ["Glass floor panels", "Private plunge pool", "Direct ocean access", "Sunset panorama"],
+    "size": "120 m²",
+    "pricePerNight": 0
+  },
+  {
+    "id": "royal-beach-villa",
+    "name": "Royal Beach Villa",
+    "tagline": "Your private stretch of paradise",
+    "description": "An exclusive beachfront villa with 50 metres of private beach.",
+    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&h=500&fit=crop&auto=format",
+    "features": ["Private beach access", "Infinity pool", "Outdoor rain shower", "Dedicated butler"],
+    "size": "280 m²",
+    "pricePerNight": 0
+  },
+  {
+    "id": "garden-sanctuary",
+    "name": "Tropical Garden Sanctuary",
+    "tagline": "Immersed in a living Eden",
+    "description": "Nestled within lush tropical gardens with serene privacy.",
+    "image": "https://images.unsplash.com/photo-1540541338537-41120d1fc163?w=800&h=500&fit=crop&auto=format",
+    "features": ["Open-air bathtub", "Garden terrace", "Artisan Balinese décor", "Outdoor dining"],
+    "size": "160 m²",
+    "pricePerNight": 0
+  },
+  {
+    "id": "penthouse-haven",
+    "name": "Penthouse Haven",
+    "tagline": "The pinnacle of elevation and opulence",
+    "description": "Commanding panoramic 360° views from the highest vantage point.",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=500&fit=crop&auto=format",
+    "features": ["360° panoramic views", "Rooftop jacuzzi", "Private cinema", "Curated spirits bar"],
+    "size": "420 m²",
+    "pricePerNight": 0
+  },
+  {
+    "id": "lagoon-treehouse",
+    "name": "Lagoon Treehouse Retreat",
+    "tagline": "Canopy-level serenity above the waters",
+    "description": "Elevated among ancient palms over a shimmering lagoon.",
+    "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=800&h=500&fit=crop&auto=format",
+    "features": ["Sky-deck terrace", "Suspended hammock", "Lagoon kayak access", "Stargazing telescope"],
+    "size": "200 m²",
+    "pricePerNight": 0
+  }
+]

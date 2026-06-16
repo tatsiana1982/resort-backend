@@ -1,0 +1,20 @@
+name = "resort-backend"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "resort-db"
+database_id = "35d34a7c-8af8-4957-9c4e-a522c1cc9731"
+migrations_dir = "migrations"
+
+# R2 optional — uncomment when enabled in dashboard (low traffic uses D1 only)
+# [[r2_buckets]]
+# binding = "IMAGES"
+# bucket_name = "resort-images"
+
+[vars]
+FRONTEND_URL = "https://virtual-resort-frontend.tatsiyarash1982.workers.dev"
